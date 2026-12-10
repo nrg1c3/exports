@@ -1,0 +1,54 @@
+/* الهوية البصرية الرسمية لـ NRG — «Code Spark» (NRG · Brand Identity 2026، اعتمدها المستخدم 14 نوفمبر 2026).
+   الألوان الأساسية من بطاقة الهوية: Midnight Navy #0B1B2B · Sunrise Orange #F26B1D · Amber #FFB347 · Paper #F7F5F0 · Slate #5B6B7A.
+   السطح والحدود والنص الثانوي درجات مشتقة منها عشان التباين (AA).
+   ممنوع استخدام ألوان أو قيم خارج الملف ده. */
+:root {
+  color-scheme: dark;
+
+  /* الألوان */
+  --c-bg: #0B1B2B;          /* Midnight Navy — الخلفية */
+  --c-surface: #13283D;     /* الكروت (مشتق من الكحلي) */
+  --c-border: #22394F;      /* حدود زخرفية (مشتق) */
+  --c-text: #F7F5F0;        /* Paper — النص */
+  --c-text-2: #B4BFCA;      /* نص ثانوي (Slate فاتح للتباين) */
+  --c-line-strong: #7D8D9C; /* حدود الحقول والأزرار الثانوية (Slate فاتح، تباين ≥ 3:1) */
+  --c-amber: #FFB347;       /* Amber — العناوين الصغيرة والوسوم */
+  --c-accent: #F26B1D;      /* Sunrise Orange — الأزرار والأرقام والتمييز */
+  --c-on-accent: #0B1B2B;   /* النص فوق البرتقالي */
+  --c-slate: #5B6B7A;       /* Slate — للزخرفة بس، مش للنص */
+
+  /* الخطوط */
+  --f-head: 'Cairo', system-ui, sans-serif;
+  --f-body: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+
+  /* المقاسات */
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: clamp(1.625rem, 1.2rem + 2vw, 2.25rem);
+  --fs-3xl: clamp(2rem, 1.3rem + 3.6vw, 3.5rem);
+
+  /* المسافات */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4.5rem;
+
+  /* الشكل */
+  --radius: 22px;
+  --radius-lg: 24px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+  --line: 1px;
+  --ring-alpha: 18%;        /* شفافية دواير الخلفية */
+  --container: 72rem;
+  --gutter: 1rem;
+  --tap: 48px;             /* أقل هدف لمس — docs/A11Y-CHECKLIST.md */
+  --mbar-h: 4.5rem;         /* شريط التواصل السفلي على الموبايل */
+  --shot-w: 9.5rem;         /* عرض صورة الشاشة على الموبايل */
+}

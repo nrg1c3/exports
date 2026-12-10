@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exports.nrg-egypt.com/sitemap.xml
